@@ -1,0 +1,4 @@
+yolo task=detect mode=predict ^
+model=runs/detect/train3/weights/best.pt ^
+source=yolo_dataset/images/val ^
+conf=0.25
